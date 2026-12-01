@@ -4,188 +4,137 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anvaya Studio – Developer Roblox | Portofolio</title>
-<meta name="description" content="Portofolio Anvaya Studio, studio Roblox untuk building dan layout map sesuai request, sistem scripting, dan website. 3 map pilihan dan pengalaman lebih dari 1 tahun.">
-<meta name="theme-color" content="#06100B">
+<meta name="description" content="Portofolio Anvaya Studio, studio Roblox untuk building map, sistem scripting, dan website.">
+<meta name="theme-color" content="#0B140F">
 <link rel="icon" href="logo.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.th||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch(e){document.documentElement.dataset.theme='dark'}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="brand" href="#home"><img src="logo.webp" alt=""><span>Anvaya Studio</span></a>
-<nav class="pill" aria-label="Navigasi utama"><i class="ind"></i><img class="mascot" src="logo.webp" alt=""><a data-nav href="#home">Home</a><a data-nav href="#keahlian">Keahlian</a><a data-nav href="#map">Karya</a><a data-nav href="#website">Website</a><a data-nav href="#kontak">Kontak</a></nav>
+<nav class="pill" aria-label="Menu"><i class="ind"></i><img class="mascot" src="logo.webp" alt="">
+<a data-nav href="#home">Home</a><a data-nav href="#about" data-en="About">Tentang</a><a data-nav href="#portfolio" data-en="Portfolio">Portofolio</a><a data-nav href="#contact" data-en="Contact">Kontak</a></nav>
+<div class="ctrl"><button id="lg" type="button" aria-label="Bahasa / Language"><b>ID</b><b>EN</b></button><button id="tm" type="button" aria-label="Tema / Theme"></button></div>
 
 <main>
-<header class="hero" id="home">
-  <div class="bg" aria-hidden="true"><img class="b0" src="img/pj-plaza.webp" alt=""><img class="b1" src="img/pj-plaza.webp" alt=""></div>
-  <div class="wrap">
-    <p class="role">Studio pengembang Roblox</p>
-    <h1>Map dan sistem Roblox yang siap dimainkan.</h1>
-    <p class="lead">Kami Anvaya Studio, studio yang mengerjakan map Roblox dan website dengan pengalaman lebih dari 1 tahun. Kami membangun layout dan building map sesuai request, membuat sistem dari nol, memperbaiki bug, dan mengoptimalkannya supaya map tetap ringan.</p>
-    <div class="actions"><a class="btn" href="#map">Lihat 3 map</a><a class="btn alt" href="#keahlian">Keahlian kami</a></div>
-  </div>
-  <dl class="wrap facts">
-    <div><dt>map pilihan</dt><dd>3</dd></div>
-    <div><dt>pengalaman Roblox Studio</dt><dd>1+ tahun</dd></div>
-    <div><dt>pemain aktif sekaligus di Tipzy Bears</dt><dd>300+</dd></div>
-    <div><dt>checkpoint di Aurora Obstacle</dt><dd>20</dd></div>
-  </dl>
-</header>
-
-<section class="sect dark topo" id="keahlian">
-  <div class="wrap split">
-    <h2>Yang bisa kami kerjakan</h2>
-    <ul class="tl">
-      <li><h3>Building dan layout map sesuai request</h3><p>Membangun layout, area, dan interior map dari konsep atau referensi yang diminta, lengkap dengan suasana dan detailnya.</p></li>
-      <li><h3>Membuat sistem dari nol</h3><p>Dari sistem request sampai musik, UI, dan leaderboard, dirancang sesuai kebutuhan map.</p></li>
-      <li><h3>Memperbaiki bug sistem</h3><p>Melacak penyebab bug di script dan sistem yang sudah berjalan, lalu memperbaikinya tanpa merusak fitur lain.</p></li>
-      <li><h3>Optimasi sistem</h3><p>Merapikan dan meringankan sistem supaya map tetap lancar saat pemain ramai.</p></li>
-      <li><h3>Roblox Studio dan website</h3><p>Mengerjakan sisi game dan website yang terhubung dengannya.</p></li>
-      <li><h3>Kerja berdua</h3><p>Biasanya satu orang di building dan satu di scripting, jadi pembagian tugasnya jelas.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section class="sect sheet light topo" id="map">
-  <div class="wrap head">
-    <h2>Tiga map di bawah naungan Anvaya Studio</h2>
-    <div class="ctl">
-      <div class="tabs" role="tablist" aria-label="Pilih map"><button role="tab" aria-selected="true">Premium Java</button><button role="tab" aria-selected="false">Tipzy Bears V2</button><button role="tab" aria-selected="false">Aurora Obstacle</button></div>
-      <button class="arrow" type="button" aria-label="Map sebelumnya" data-d="-1">&lsaquo;</button><button class="arrow" type="button" aria-label="Map berikutnya" data-d="1">&rsaquo;</button>
+<section class="scene" id="home">
+  <div class="stage">
+    <img src="img/pj-plaza.webp" alt="Premium Java plaza" width="1280" height="649">
+    <div class="hero-t">
+      <p class="eyebrow" data-en="Roblox development studio">Studio pengembang Roblox</p>
+      <h1 data-en="Welcome to Anvaya Studio">Selamat datang di Anvaya Studio</h1>
+      <p class="lead" data-en="Roblox maps and systems, ready to play.">Map dan sistem Roblox yang siap dimainkan.</p>
     </div>
-  </div>
-  <div class="track">
-    <article class="card">
-      <div class="gal">
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/pj-plaza.webp" alt="Plaza utama Premium Java dengan gapura ukiran emas dan lampu neon oranye" width="1280" height="649"></button>
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/pj-lorong.webp" alt="Lorong poster event di Premium Java" loading="lazy" width="1280" height="649"></button>
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/pj-lounge.webp" alt="Area lounge dengan meja billiard di Premium Java" loading="lazy" width="1280" height="649"></button>
-      </div>
-      <div class="body">
-        <div class="tags"><span class="tag">Party Jawa modern</span><span class="tag">Event</span></div>
-        <h3>(event fyp) Premium Java</h3>
-        <p>Vibes party Jawa yang modern dan kekinian: ornamen tradisional berpadu neon, marmer, dan interior lounge.</p>
-        <dl class="spec"><dt>Studio</dt><dd>Anvaya Studio</dd><dt>Engine</dt><dd>Roblox Studio</dd><dt>Jenis</dt><dd>Map event</dd></dl>
-        <ul class="points">
-          <li>Plaza dengan gapura ukiran emas dan panggung berhias siluet wayang</li>
-          <li>Lounge dengan meja billiard, karpet bermotif, dan papan leaderboard</li>
-          <li>Lorong poster untuk event konten berhadiah Robux</li>
-        </ul>
-        <a class="btn" href="https://www.roblox.com/share?code=fe16db75501a6b42b6c1a7a71a3c9b3f&amp;type=ExperienceDetails&amp;stamp=1796108080271" target="_blank" rel="noopener">Mainkan di Roblox</a>
-      </div>
-    </article>
-    <article class="card">
-      <div class="gal">
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/tb-lapangan.webp" alt="Lapangan basket urban di Tipzy Bears V2" loading="lazy" width="1280" height="649"></button>
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/tb-sungai.webp" alt="Pemandangan kota dan sungai dari atas di Tipzy Bears V2" loading="lazy" width="1280" height="649"></button>
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/tb-hp.webp" alt="UI iPhone di dalam game Tipzy Bears V2" loading="lazy" width="1280" height="649"></button>
-      </div>
-      <div class="body">
-        <div class="tags"><span class="tag">Kota</span><span class="tag">Lagu sedih, cocok untuk galau</span></div>
-        <h3>Tipzy Bears V2</h3>
-        <p>Map bertema perkotaan dengan vibes lagu-lagu sedih. Dibangun dari nol, sistemnya terhubung ke anvayastudio.id.</p>
-        <dl class="spec"><dt>Studio</dt><dd>Anvaya Studio</dd><dt>Engine</dt><dd>Roblox Studio</dd><dt>Jenis</dt><dd>Map kota</dd></dl>
-        <ul class="points">
-          <li>Musik baru bisa ditambah dari website dan langsung diputar di map, tanpa restart server</li>
-          <li>Pemain aktif pernah tembus 300+</li>
-          <li>Lapangan basket, area sungai, dan UI iPhone di dalam game</li>
-        </ul>
-        <a class="btn" href="https://www.roblox.com/share?code=4f39c03aba60d9419e6ca7e7d4d47b7c&amp;type=ExperienceDetails&amp;stamp=1796108115233" target="_blank" rel="noopener">Mainkan di Roblox</a>
-      </div>
-    </article>
-    <article class="card">
-      <div class="gal">
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/ao-pulau.webp" alt="Pulau melayang bertema aurora dengan leaderboard di Aurora Obstacle" loading="lazy" width="1280" height="649"></button>
-        <button class="zoom" type="button" aria-label="Perbesar gambar"><img src="img/ao-langit.webp" alt="Rangkaian platform obstacle di bawah langit aurora" loading="lazy" width="1280" height="649"></button>
-      </div>
-      <div class="body">
-        <div class="tags"><span class="tag">Obstacle</span><span class="tag">Event balap</span></div>
-        <h3>[FREE AVA] Aurora Obstacle</h3>
-        <p>Obstacle bertema aurora dengan 20 checkpoint, cocok untuk event balap.</p>
-        <dl class="spec"><dt>Studio</dt><dd>Anvaya Studio</dd><dt>Engine</dt><dd>Roblox Studio</dd><dt>Jenis</dt><dd>Map obstacle</dd></dl>
-        <ul class="points">
-          <li>20 checkpoint dari awal sampai akhir</li>
-          <li>Leaderboard Speedrun dan Top Time Played</li>
-          <li>Pulau melayang dan platform bermotif di bawah langit aurora</li>
-        </ul>
-        <a class="btn" href="https://www.roblox.com/share?code=54a94c8364e3c0418564300d4fde5df3&amp;type=ExperienceDetails&amp;stamp=1796108129912" target="_blank" rel="noopener">Mainkan di Roblox</a>
-      </div>
-    </article>
+    <p class="hint" data-en="Scroll to explore">Gulir untuk menjelajah</p>
   </div>
 </section>
 
-<section class="sect sheet" id="website">
+<section class="sect topo" id="about">
   <div class="wrap">
-    <div class="studio">
-      <span class="spin" role="img" aria-label="Logo Anvaya Studio"><img class="spin-ring" src="ring.webp" alt="" draggable="false"><img src="center.webp" alt="" draggable="false"></span>
+    <div class="about">
       <div>
-        <h2>Anvaya Studio, tempat kreator Roblox mengurus audio dan script</h2>
-        <ul style="margin-top:1.6rem">
-          <li><h3>Upload sound</h3><p>Tempel link YouTube atau SoundCloud, atau upload file MP3, WAV, OGG, lalu kirim ke Roblox.</p></li>
-          <li><h3>Lindungi script Luau</h3><p>Obfuscate script Luau untuk melindungi script dari disalin orang lain.</p></li>
-          <li><h3>Backup DataStore</h3><p>Ambil snapshot DataStore game lewat Open Cloud, lalu pulihkan ke map yang sama atau map baru.</p></li>
-        </ul>
-        <a class="btn" href="https://anvayastudio.id" target="_blank" rel="noopener">Buka anvayastudio.id</a>
+        <h2 class="hi rv"><span data-en="Hi, we're">Halo, kami</span>Anvaya Studio</h2>
+        <p class="lead2 rv" data-en="We build Roblox maps and websites with over 1 year of experience: layouts and buildings to your brief, systems from scratch, bug fixes, and optimization so your map stays light.">Studio yang mengerjakan map Roblox dan website dengan pengalaman lebih dari 1 tahun: layout dan building sesuai request, sistem dari nol, perbaikan bug, dan optimasi supaya map tetap ringan.</p>
+        <div class="actions rv"><a class="btn" href="#portfolio" data-en="See our work">Lihat karya kami</a><a class="btn alt" href="#contact" data-en="Get in touch">Hubungi kami</a></div>
       </div>
+      <div class="ptw rv">
+        <div class="pt"><img class="g" src="img/pj-lounge.webp" alt="" width="1280" height="649"><img class="c" src="img/pj-lounge.webp" alt="Premium Java lounge" width="1280" height="649"></div>
+        <span class="spin"><img class="spin-ring" src="ring.webp" alt=""><img src="center.webp" alt="Anvaya Studio"></span>
+      </div>
+    </div>
+
+    <div class="tls">
+      <div><h3 class="sub rv" data-en="What we do">Layanan kami</h3>
+        <ol class="tl">
+          <li><h4 data-en="Map building and layout to your brief">Building dan layout map sesuai request</h4><p data-en="Layouts, areas, and interiors from your concept or references, with the mood and detail to match.">Membangun layout, area, dan interior map dari konsep atau referensi, lengkap dengan suasana dan detailnya.</p></li>
+          <li><h4 data-en="Systems built from scratch">Membuat sistem dari nol</h4><p data-en="From request systems to music, UI, and leaderboards, designed around your map.">Dari sistem request sampai musik, UI, dan leaderboard, dirancang sesuai kebutuhan map.</p></li>
+          <li><h4 data-en="Bug fixing">Memperbaiki bug sistem</h4><p data-en="We trace the cause in running scripts and fix it without breaking other features.">Melacak penyebab bug di script yang sudah berjalan, lalu memperbaikinya tanpa merusak fitur lain.</p></li>
+        </ol></div>
+      <div><h3 class="sub rv" data-en="How we work">Cara kami bekerja</h3>
+        <ol class="tl">
+          <li><h4 data-en="System optimization">Optimasi sistem</h4><p data-en="We tidy and slim down systems so the map stays smooth when it gets crowded.">Merapikan dan meringankan sistem supaya map tetap lancar saat pemain ramai.</p></li>
+          <li><h4 data-en="Roblox Studio and web">Roblox Studio dan website</h4><p data-en="We handle the game side and the website connected to it.">Mengerjakan sisi game dan website yang terhubung dengannya.</p></li>
+          <li><h4 data-en="A team of two">Kerja berdua</h4><p data-en="Usually one on building and one on scripting, so roles stay clear.">Biasanya satu orang di building dan satu di scripting, jadi pembagian tugasnya jelas.</p></li>
+        </ol></div>
+    </div>
+
+    <div class="folders">
+      <a class="fd" href="#portfolio" data-tab="0"><span class="bk"></span><div class="pk"><img src="img/pj-plaza.webp" alt=""><img src="img/tb-lapangan.webp" alt=""><img src="img/ao-pulau.webp" alt=""></div><div class="ft"><div><b>3</b><span data-en="Maps">Map</span></div><i>→</i></div></a>
+      <a class="fd" href="#portfolio" data-tab="1"><span class="bk"></span><div class="pk"><span>♪</span><span>{ }</span><span>⤓</span></div><div class="ft"><div><b>3</b><span data-en="Web tools">Tools web</span></div><i>→</i></div></a>
+      <a class="fd" href="#portfolio" data-tab="2"><span class="bk"></span><div class="pk"><span>300+</span><span>20</span><span>1+</span></div><div class="ft"><div><b>4</b><span data-en="Highlights">Sorotan</span></div><i>→</i></div></a>
     </div>
   </div>
 </section>
 
-<section class="sect sheet light topo" id="kontak">
-  <div class="wrap">
-    <h2>Mau bikin map atau sistem Roblox bareng?</h2>
-    <div class="bento">
-      <a class="bc a" href="https://discord.gg/DaXWtQmq9u" target="_blank" rel="noopener"><div><h3>Discord Anvaya Studio</h3><p>Hubungi kami lewat server Discord Anvaya Studio.</p></div><span class="btn">Gabung Discord</span></a>
-      <a class="bc b" href="https://anvayastudio.id" target="_blank" rel="noopener"><div><h3>anvayastudio.id</h3><p>Upload sound, obfuscate script, dan backup DataStore.</p></div><span class="btn">Buka website</span></a>
+<section class="curtain" aria-hidden="true">
+  <div class="stage"><span class="big" data-en="Portfolio">Portofolio</span>
+    <div class="wipe alt"><span class="big" data-en="Portfolio">Portofolio</span></div></div>
+</section>
+
+<section class="sect alt topo" id="portfolio">
+  <div class="wrap hd">
+    <h2 data-en="Portfolio">Portofolio</h2>
+    <div class="tabs" role="tablist"><i></i><button role="tab" aria-selected="true" data-en="Maps">Map</button><button role="tab" aria-selected="false" data-en="Web tools">Tools web</button><button role="tab" aria-selected="false" data-en="Highlights">Sorotan</button></div>
+  </div>
+
+  <div class="panel" role="tabpanel">
+    <article class="card"><button class="im zoom" type="button" aria-label="Zoom"><img src="img/pj-plaza.webp" alt="Premium Java" width="1280" height="649"></button>
+      <div class="bd"><div class="tags"><span data-en="Modern Javanese party">Party Jawa modern</span><span>Event</span></div><h3>(event fyp) Premium Java</h3><p data-en="A modern, trendy Javanese party vibe: gold-carved gates, neon, marble, and a billiard lounge.">Vibes party Jawa yang modern dan kekinian: gapura ukiran emas, neon, marmer, dan lounge dengan meja billiard.</p>
+      <a class="btn" href="https://www.roblox.com/share?code=fe16db75501a6b42b6c1a7a71a3c9b3f&amp;type=ExperienceDetails&amp;stamp=1796108080271" target="_blank" rel="noopener" data-en="Play on Roblox">Mainkan di Roblox</a></div></article>
+    <article class="card"><button class="im zoom" type="button" aria-label="Zoom"><img src="img/tb-lapangan.webp" alt="Tipzy Bears V2" loading="lazy" width="1280" height="649"></button>
+      <div class="bd"><div class="tags"><span data-en="City">Kota</span><span data-en="Sad songs">Lagu sedih</span></div><h3>Tipzy Bears V2</h3><p data-en="A city-themed map with sad-song vibes, built from scratch. New music is added from the website with no server restart. Peaked at 300+ active players.">Map bertema perkotaan dengan vibes lagu sedih, dibangun dari nol. Musik baru ditambah dari website tanpa restart server. Pemain aktif pernah tembus 300+.</p>
+      <a class="btn" href="https://www.roblox.com/share?code=4f39c03aba60d9419e6ca7e7d4d47b7c&amp;type=ExperienceDetails&amp;stamp=1796108115233" target="_blank" rel="noopener" data-en="Play on Roblox">Mainkan di Roblox</a></div></article>
+    <article class="card"><button class="im zoom" type="button" aria-label="Zoom"><img src="img/ao-pulau.webp" alt="Aurora Obstacle" loading="lazy" width="1280" height="649"></button>
+      <div class="bd"><div class="tags"><span>Obstacle</span><span data-en="Race event">Event balap</span></div><h3>[FREE AVA] Aurora Obstacle</h3><p data-en="An aurora-themed obstacle course with 20 checkpoints plus Speedrun and Top Time Played leaderboards, great for race events.">Obstacle bertema aurora dengan 20 checkpoint, leaderboard Speedrun dan Top Time Played, cocok untuk event balap.</p>
+      <a class="btn" href="https://www.roblox.com/share?code=54a94c8364e3c0418564300d4fde5df3&amp;type=ExperienceDetails&amp;stamp=1796108129912" target="_blank" rel="noopener" data-en="Play on Roblox">Mainkan di Roblox</a></div></article>
+  </div>
+
+  <div class="panel" role="tabpanel" hidden>
+    <article class="card"><div class="im ic">♪</div><div class="bd"><h3 data-en="Upload sound">Upload sound</h3><p data-en="Paste a YouTube or SoundCloud link, or upload MP3, WAV, OGG, then send it to Roblox.">Tempel link YouTube atau SoundCloud, atau upload MP3, WAV, OGG, lalu kirim ke Roblox.</p><a class="btn" href="https://anvayastudio.id" target="_blank" rel="noopener" data-en="Open website">Buka website</a></div></article>
+    <article class="card"><div class="im ic">{ }</div><div class="bd"><h3 data-en="Protect Luau scripts">Lindungi script Luau</h3><p data-en="Obfuscate Luau scripts so they are harder to copy.">Obfuscate script Luau supaya tidak mudah disalin orang lain.</p><a class="btn" href="https://anvayastudio.id" target="_blank" rel="noopener" data-en="Open website">Buka website</a></div></article>
+    <article class="card"><div class="im ic">⤓</div><div class="bd"><h3 data-en="DataStore backup">Backup DataStore</h3><p data-en="Snapshot your game's DataStore via Open Cloud, then restore it to the same map or a new one.">Ambil snapshot DataStore lewat Open Cloud, lalu pulihkan ke map yang sama atau map baru.</p><a class="btn" href="https://anvayastudio.id" target="_blank" rel="noopener" data-en="Open website">Buka website</a></div></article>
+  </div>
+
+  <div class="panel" role="tabpanel" hidden>
+    <article class="card st"><b>3</b><p data-en="featured maps">map pilihan</p></article>
+    <article class="card st"><b>1+</b><p data-en="years of Roblox Studio experience">tahun pengalaman Roblox Studio</p></article>
+    <article class="card st"><b>300+</b><p data-en="concurrent players at Tipzy Bears">pemain aktif sekaligus di Tipzy Bears</p></article>
+    <article class="card st"><b>20</b><p data-en="checkpoints in Aurora Obstacle">checkpoint di Aurora Obstacle</p></article>
+  </div>
+
+  <div class="arrows"><button type="button" class="arrow" data-d="-1" aria-label="Prev">‹</button><button type="button" class="arrow" data-d="1" aria-label="Next">›</button></div>
+
+  <div class="wrap gl-w">
+    <h3 class="sub" data-en="Gallery">Galeri</h3>
+    <div class="gl">
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/pj-plaza.webp" alt="Premium Java plaza" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/tb-sungai.webp" alt="Tipzy Bears river" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/ao-langit.webp" alt="Aurora Obstacle sky" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/pj-lorong.webp" alt="Premium Java corridor" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/tb-hp.webp" alt="Tipzy Bears iPhone UI" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/pj-lounge.webp" alt="Premium Java lounge" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/tb-lapangan.webp" alt="Tipzy Bears court" loading="lazy" width="1280" height="649"></button>
+      <button class="ph zoom" type="button" aria-label="Zoom"><img src="img/ao-pulau.webp" alt="Aurora Obstacle island" loading="lazy" width="1280" height="649"></button>
     </div>
-    <div class="foot"><span>© 2026 Anvaya Studio</span><span>Studio pengembang Roblox</span></div>
+  </div>
+</section>
+
+<section class="sect topo" id="contact">
+  <div class="wrap">
+    <h2 class="rv" data-en="Want to build a Roblox map or system together?">Mau bikin map atau sistem Roblox bareng?</h2>
+    <div class="ct">
+      <div class="find rv"><h3 class="sub" data-en="Find us">Temukan kami</h3>
+        <a href="https://discord.gg/DaXWtQmq9u" target="_blank" rel="noopener"><div><b>Discord Anvaya Studio</b><span data-en="Join our Discord server">Gabung server Discord kami</span></div><i>↗</i></a>
+        <a href="https://anvayastudio.id" target="_blank" rel="noopener"><div><b>anvayastudio.id</b><span data-en="Upload sound, obfuscate scripts, back up DataStore">Upload sound, obfuscate script, backup DataStore</span></div><i>↗</i></a></div>
+      <div class="cta rv"><span class="spin"><img class="spin-ring" src="ring.webp" alt=""><img src="center.webp" alt=""></span><h3 data-en="Let's talk on Discord">Ayo ngobrol di Discord</h3><p data-en="Tell us your map idea or the system you need.">Ceritakan ide map atau sistem yang kamu butuhkan.</p><a class="btn" href="https://discord.gg/DaXWtQmq9u" target="_blank" rel="noopener" data-en="Join Discord">Gabung Discord</a></div>
+    </div>
+    <div class="foot"><span>© 2026 Anvaya Studio</span><span data-en="Roblox development studio">Studio pengembang Roblox</span></div>
   </div>
 </section>
 </main>
-
-<dialog class="lb" id="lb" aria-label="Pratinjau gambar"><button type="button">Tutup</button><img alt=""></dialog>
-
-<script>
-(function(){
-  var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));},
-      rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  /* lightbox */
-  var d=document.getElementById('lb'),im=d.querySelector('img');
-  $('.zoom').forEach(function(b){b.addEventListener('click',function(){var m=b.querySelector('img');im.src=m.currentSrc||m.src;im.alt=m.alt;d.showModal();});});
-  d.addEventListener('click',function(e){if(e.target!==im)d.close();});
-  /* sorotan hero mengikuti kursor */
-  var hero=document.getElementById('home');
-  hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px');});
-  /* nav: penanda aktif bergeser */
-  var nav=document.querySelector('.pill'),ind=nav.querySelector('.ind'),mas=nav.querySelector('.mascot'),links=$('[data-nav]',nav),cur=links[0];
-  function place(a){cur=a;ind.style.width=a.offsetWidth+'px';ind.style.transform='translateX('+a.offsetLeft+'px)';mas.style.transform='translateX('+(a.offsetLeft+a.offsetWidth/2-11)+'px)';}
-  function setActive(id){links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;if(on){a.setAttribute('aria-current','true');place(a);}else a.removeAttribute('aria-current');});}
-  addEventListener('resize',function(){place(cur);});
-  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){place(cur);});
-  place(cur);links[0].setAttribute('aria-current','true');
-  /* carousel karya */
-  var tr=document.querySelector('.track'),cs=$('.card',tr),tabs=$('[role=tab]'),
-      pl=function(){return parseFloat(getComputedStyle(tr).paddingLeft)||0;};
-  function idx(){var c=tr.scrollLeft+tr.clientWidth/2,b=0,bd=1e9;cs.forEach(function(el,i){var x=Math.abs(el.offsetLeft+el.offsetWidth/2-c);if(x<bd){bd=x;b=i;}});return b;}
-  function go(i){i=Math.max(0,Math.min(cs.length-1,i));tr.scrollTo({left:cs[i].offsetLeft-pl(),behavior:rm?'auto':'smooth'});}
-  tr.addEventListener('scroll',function(){var i=idx();tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);});},{passive:true});
-  tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i);});});
-  $('.arrow').forEach(function(a){a.addEventListener('click',function(){go(idx()+(+a.dataset.d));});});
-  if(!('IntersectionObserver' in window))return;
-  /* bagian aktif */
-  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:'-45% 0px -50% 0px'});
-  ['home','keahlian','map','website','kontak'].forEach(function(id){so.observe(document.getElementById(id));});
-  /* timeline keahlian: item di tengah layar menyala */
-  var tl=document.querySelector('.tl'),lis=$('li',tl);tl.classList.add('js');lis[0].classList.add('on');
-  var to=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting);});},{rootMargin:'-42% 0px -42% 0px'});
-  lis.forEach(function(l){to.observe(l);});
-  /* muncul saat scroll + hitung naik */
-  function count(el){var m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;var n=+m[1],t0=null;function s(t){t0=t0||t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+m[2];if(p<1)requestAnimationFrame(s);}el.textContent='0'+m[2];requestAnimationFrame(s);}
-  if(rm)return;
-  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');ro.unobserve(t);if(t.parentNode.classList.contains('facts'))count(t.querySelector('dd'));setTimeout(function(){t.classList.remove('rv','in');t.style.removeProperty('--i');},1100);});},{threshold:.15});
-  $('.sect h2,.studio,.bc,.facts>div').forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--i',i%4);ro.observe(el);});
-})();
-</script>
+<dialog class="lb" id="lb" aria-label="Preview"><button type="button">✕</button><img alt=""></dialog>
+<script src="script.js"></script>
 </body>
 </html>
