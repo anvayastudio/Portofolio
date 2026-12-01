@@ -17,7 +17,7 @@ h2{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:800;letter-spacing:-.035em;lin
 .topo>*{position:relative;z-index:1}
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.5rem;border-radius:14px;background:var(--acc);color:var(--on);font-weight:700;border:1.5px solid var(--acc);cursor:pointer;transition:filter .2s,transform .2s}
 .btn:hover{filter:brightness(1.07);transform:translateY(-2px)}
-.btn.alt{background:transparent;color:var(--ink);border-color:var(--ln)}.btn.alt:hover{border-color:var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 40%,transparent)}.btn.ghost:hover{border-color:var(--acc);color:var(--ink)}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
 
 /* nav */

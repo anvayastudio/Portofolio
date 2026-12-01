@@ -7,8 +7,8 @@ function th(t){de.dataset.theme=t;var m=d.querySelector('meta[name=theme-color]'
 th(de.dataset.theme||'dark');
 d.getElementById('tm').onclick=function(){var t=de.dataset.theme=='dark'?'light':'dark';th(t);S('th',t)};
 /* bahasa */
-var T={id:['Anvaya Studio – Developer Roblox | Portofolio','Portofolio Anvaya Studio, studio Roblox untuk building map, sistem scripting, dan website.'],
-en:['Anvaya Studio – Roblox Developer | Portfolio','Anvaya Studio portfolio: a Roblox studio for map building, scripting systems, and websites.']};
+var T={id:['Anvaya Studio – Solusi Kebutuhan Roblox | Portofolio','Anvaya Studio melayani kebutuhan Roblox dari game hingga studio: map, sistem scripting, website, hingga Robux.'],
+en:['Anvaya Studio – Your Roblox Partner | Portfolio','Anvaya Studio covers every Roblox need, from games to studio work: maps, scripting systems, websites, and Robux.']};
 $('[data-en]').forEach(function(e){e.dataset.id=e.innerHTML});
 function lang(l){de.lang=l;$('[data-en]').forEach(function(e){e.innerHTML=l=='en'?e.dataset.en:e.dataset.id});
 d.title=T[l][0];d.querySelector('meta[name=description]').content=T[l][1];place(cur);tab(ct)}
