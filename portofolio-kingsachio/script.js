@@ -7,8 +7,8 @@ function th(t){de.dataset.theme=t;var m=d.querySelector('meta[name=theme-color]'
 th(de.dataset.theme||'dark');
 d.getElementById('tm').onclick=function(){var t=de.dataset.theme=='dark'?'light':'dark';th(t);S('th',t)};
 /* bahasa */
-var T={id:['Anvaya Studio – Solusi Kebutuhan Roblox | Portofolio','Anvaya Studio melayani kebutuhan Roblox dari game hingga studio: map, sistem scripting, website, hingga Robux.'],
-en:['Anvaya Studio – Your Roblox Partner | Portfolio','Anvaya Studio covers every Roblox need, from games to studio work: maps, scripting systems, websites, and Robux.']};
+var T={id:['Anvaya Studio – Solusi Kebutuhan Roblox | Portofolio','Anvaya Studio melayani kebutuhan Roblox dari game hingga studio: map, sistem scripting, website, hingga Robux. Order melalui Discord.'],
+en:['Anvaya Studio – Your Roblox Partner | Portfolio','Anvaya Studio covers every Roblox need, from games to studio work: maps, scripting systems, websites, and Robux. Order through Discord.']};
 $('[data-en]').forEach(function(e){e.dataset.id=e.innerHTML});
 function lang(l){de.lang=l;$('[data-en]').forEach(function(e){e.innerHTML=l=='en'?e.dataset.en:e.dataset.id});
 d.title=T[l][0];d.querySelector('meta[name=description]').content=T[l][1];place(cur);tab(ct)}
@@ -32,7 +32,7 @@ function m(){g.s=sc.offsetTop;g.sh=sc.offsetHeight-innerHeight;g.c=cu.offsetTop;
 function cl(v){return v<0?0:v>1?1:v}
 function tick(){busy=0;if(rm)return;var y=scrollY,p=cl((y-g.s)/g.sh),q=cl((y-g.c)/g.ch);
 if(p!==lp){lp=p;hi.style.transform='scale('+(1+p*.6).toFixed(3)+')';ov.style.opacity=p.toFixed(3);ht.style.opacity=cl(p*3-.3).toFixed(3);ht.style.transform='translateY('+((1-p)*50).toFixed(1)+'px)';hn.style.opacity=cl(1-p*5).toFixed(3)}
-if(q!==lq){lq=q;var s='scale('+(.62+q*.38).toFixed(3)+')';bigs.forEach(function(b){b.style.transform=s});wp.style.clipPath='circle('+Math.round(cl((q-.12)/.66)*1.06*g.d)+'px at 100% 100%)'}}
+if(q!==lq){lq=q;var s='scale('+(.62+q*.38).toFixed(3)+')';bigs.forEach(function(b){b.style.transform=s});wp.style.transform='translate(-50%,-50%) scale('+(cl((q-.12)/.66)*1.06*g.d/(1.7*Math.max(innerWidth,innerHeight))).toFixed(4)+')'}}
 function req(){if(!busy){busy=1;requestAnimationFrame(tick)}}
 addEventListener('scroll',req,{passive:true});
 addEventListener('resize',function(){m();req()});addEventListener('load',function(){m();req()});
